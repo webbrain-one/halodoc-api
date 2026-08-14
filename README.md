@@ -1,3 +1,5 @@
+
+
 # [halodoc](https://halodoc.com) api
 Unofficial API and Web Scraping from halodoc.com
 
@@ -78,10 +80,10 @@ Get similar product of medicine product
 GET /medicine/similar/nutrilon-royal-3-madu-susu-pertumbuhan-bubuk-400-gr
 ```
 ####  GET /doctor/specialities
-Get location suggestion
+Get doctor specialities
 Max count is 500
 ```url
-PUT /doctor/specialities/:count/
+GET /doctor/specialities/:count
 ```
 
 #### GET /doctor/:slug
